@@ -1,0 +1,52 @@
+# Удалить неправильный
+Remove-Item gitignore.txt   # если есть
+Remove-Item gitignore       # если есть
+
+# Создать правильный через PowerShell
+@"
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/key.properties
+*.jks
+*.keystore
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+.env
+.env.*
+google-services.json
+GoogleService-Info.plist
+*.secret
+*.key
+
+.DS_Store
+Thumbs.db
+
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
+# Node.js (Supabase CLI � ������)
+node_modules/
+
+
+# ��������� ����� Firebase
+supabase/functions/send-push/service-account.json
+service-account.json
+
+
+supabase/functions/send-push/service-account.json
+
